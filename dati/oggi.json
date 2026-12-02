@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "schede": [
     {
       "mercato": "ITA",
@@ -20,11 +20,11 @@
       "nota": "Posizione già aperta su Intel (aperta): oggi nessuna nuova operazione su questo mercato."
     }
   ],
-  "fatto_mattina": "2026-12-01",
-  "fatto_sera": "2026-12-01",
+  "fatto_mattina": "2026-12-02",
+  "fatto_sera": null,
   "squeeze": null,
   "portafoglio": {
-    "data": "2026-12-01",
+    "data": "2026-12-02",
     "capitale": 10000,
     "righe": [
       {
@@ -33,7 +33,7 @@
         "k": 0,
         "valore": 0.0,
         "quantita": 0.0,
-        "prezzo": 59959.484375
+        "prezzo": 59535.66015625
       },
       {
         "nome": "Ethereum",
@@ -41,18 +41,15 @@
         "k": 0,
         "valore": 0.0,
         "quantita": 0.0,
-        "prezzo": 1654.6524658203125
+        "prezzo": 1663.0745849609375
       }
     ],
     "nasdaq": {
       "stato": 0,
-      "soglia": 29093.093330078125,
-      "ultimo": 27065.4296875
+      "soglia": 29140.302333984375,
+      "ultimo": 27523.76953125
     },
-    "azioni": [
-      "Nasdaq 2x: VENDI tutto l'ETP 2x e resta in liquidità (segnale di fine mese)",
-      "Inizio mese: riporta le parti a 25% Bitcoin / 25% Ethereum / 50% Nasdaq 2x del valore totale"
-    ],
+    "azioni": [],
     "prima_volta": false,
     "investito": 0.0,
     "stato": {
@@ -60,7 +57,7 @@
       "ETH": 0,
       "NDX": 0,
       "mese_ribilanciato": "2026-12",
-      "data": "2026-12-01"
+      "data": "2026-12-02"
     }
   }
 }
