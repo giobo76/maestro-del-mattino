@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "schede": [
     {
       "mercato": "ITA",
@@ -20,11 +20,11 @@
       "nota": "Posizione già aperta su Intel (aperta): oggi nessuna nuova operazione su questo mercato."
     }
   ],
-  "fatto_mattina": "2026-12-02",
-  "fatto_sera": "2026-12-02",
+  "fatto_mattina": "2026-12-03",
+  "fatto_sera": null,
   "squeeze": null,
   "portafoglio": {
-    "data": "2026-12-02",
+    "data": "2026-12-03",
     "capitale": 10000,
     "righe": [
       {
@@ -33,7 +33,7 @@
         "k": 0,
         "valore": 0.0,
         "quantita": 0.0,
-        "prezzo": 59535.66015625
+        "prezzo": 59621.58203125
       },
       {
         "nome": "Ethereum",
@@ -41,13 +41,13 @@
         "k": 0,
         "valore": 0.0,
         "quantita": 0.0,
-        "prezzo": 1663.0745849609375
+        "prezzo": 1661.653076171875
       }
     ],
     "nasdaq": {
       "stato": 0,
-      "soglia": 29140.302333984375,
-      "ultimo": 27523.76953125
+      "soglia": 29124.21280859375,
+      "ultimo": 27367.560546875
     },
     "azioni": [],
     "prima_volta": false,
@@ -57,7 +57,7 @@
       "ETH": 0,
       "NDX": 0,
       "mese_ribilanciato": "2026-12",
-      "data": "2026-12-02"
+      "data": "2026-12-03"
     }
   }
 }
