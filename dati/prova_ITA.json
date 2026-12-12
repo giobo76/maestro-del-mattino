@@ -1,11 +1,11 @@
 {
-  "dal": "2025-12-04",
-  "al": "2026-12-03",
-  "operazioni": 12,
+  "dal": "2025-12-11",
+  "al": "2026-12-10",
+  "operazioni": 10,
   "ancora_aperte": 1,
-  "resa_annunciata": 0.346376283885158,
-  "resa_reale": 0.2859835035949878,
-  "pct_stop": 0.5,
-  "pct_2r": 0.4166666666666667,
-  "media_tutte": 0.2394178789620169
+  "resa_annunciata": 0.37016486766201134,
+  "resa_reale": 0.6621923532150709,
+  "pct_stop": 0.3,
+  "pct_2r": 0.4,
+  "media_tutte": 0.24686734002727334
 }
